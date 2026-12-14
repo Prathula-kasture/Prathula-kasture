@@ -36,6 +36,13 @@ I'm particularly interested in Artificial Intelligence and Machine Learning. I l
 - Git & GitHub
 
 ## 🚀 Projects
+### 🌿 [Crop Disease Detection System](https://github.com/Prathula-kasture/crop-disease-detection)
+
+A CNN-based application that identifies diseases in Tomato, Potato and Bell Pepper leaves using image classification.
+
+**Tech Stack:** Python, TensorFlow, Keras, CNN, Tkinter
+
+[View Project →](https://github.com/Prathula-kasture/crop-disease-detection)
 
 ### 🌿 Crop Disease Detection System
 A CNN-based application that identifies crop diseases from leaf images. The project focuses on image classification and providing useful information to help farmers understand potential crop diseases.
