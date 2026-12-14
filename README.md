@@ -44,11 +44,6 @@ A CNN-based application that identifies diseases in Tomato, Potato and Bell Pepp
 
 [View Project →](https://github.com/Prathula-kasture/crop-disease-detection)
 
-### 🌿 Crop Disease Detection System
-A CNN-based application that identifies crop diseases from leaf images. The project focuses on image classification and providing useful information to help farmers understand potential crop diseases.
-
-**Tech Stack:** Python, TensorFlow, Keras, CNN, Tkinter
-
 ### 🌱 Smart Soil Moisture Monitoring System
 An IoT project built using Arduino to monitor soil moisture levels. It explores how sensors and microcontrollers can be used in practical applications.
 
